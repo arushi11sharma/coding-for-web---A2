@@ -1,13 +1,92 @@
+/* src/index.css */
+:root{
+  --pastel-pink: #F8D7DA;
+  --pastel-mint: #D4F3E6;
+  --pastel-lav: #E7E3FF;
+  --pastel-peach: #FFE7D6;
+  --brand: #E99DB1;
+  --ink: #1f2937;
+  --muted: #6b7280;
+}
+
+* { box-sizing: border-box; }
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
+  background: #fff;
+  color: var(--ink);
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+/* headings font */
+.h-display { font-family: "Playfair Display", Georgia, serif; }
+
+/* Navbar */
+.site-header { background: #fff; border-bottom: 1px solid rgba(31,41,55,0.06); }
+
+/* Hero / carousel */
+.hero {
+  border-radius: 12px;
+  overflow: hidden;
+  background:
+    radial-gradient(60rem 60rem at -10% -10%, var(--pastel-pink), transparent 40%),
+    radial-gradient(50rem 50rem at 110% 20%, var(--brand), transparent 40%),
+    #fff;
 }
+
+/* Buttons */
+.btn-pastel {
+  background: linear-gradient(180deg, var(--brand), #e67fa3);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+}
+.btn-pastel:hover { opacity: .95; transform: translateY(-1px); }
+
+/* Product card */
+.card { 
+  border-radius: 12px; 
+  border: 1px solid rgba(31,41,55,0.06); }
+.card-img-top { 
+  border-top-left-radius: 5px; 
+  border-top-right-radius: 5px; 
+  width: 100%;
+  height: 220px;
+  object-fit: contain; 
+  padding: 15px;
+}
+
+/* small UI */
+.pastel-chip {
+  display:inline-block;
+  padding: .35rem .75rem;
+  border-radius: 999px;
+  background: rgba(233,157,177,0.12);
+  color:#7c4152;
+  font-size:.9rem;
+}
+
+/* filters pill */
+.filter-pill {
+  background: #fbfafc;
+  border-radius: .65rem;
+  padding: .35rem .6rem;
+  border: 1px solid #f1f5f9;
+}
+.filter-pill.active { background: var(--pastel-lav); }
+
+/* product hover */
+.product-card { transition: transform .18s ease, box-shadow .18s ease; }
+.product-card:hover { transform: translateY(-6px); box-shadow: 0 12px 30px rgba(16,24,40,0.06); }
+
+/* layout helpers */
+.quantity-input { width: 96px; }
+
+/* footer */
+footer .pastel-chip { font-size: .85rem; padding:.35rem .6rem; }
+
+/* muted text consistent */
+.text-muted { color: var(--muted) !important; }
+
+
